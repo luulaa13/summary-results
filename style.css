@@ -1,0 +1,288 @@
+/* Fuente Bold */
+@font-face {
+    font-family: 'Hanken Grotesk';
+    src: url('fonts/HankenGrotesk-VariableFont_wght.ttf') format('truetype');
+    font-weight: 700;  /* Negrita */
+    font-style: normal;
+}
+        
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #ecf2ff ;
+            height: 100vh;           /* Ocupa toda la pantalla */
+            display: flex;
+            justify-content: center; /* Centra horizontalmente */
+            align-items: center;     /* Centra verticalmente */
+        }
+
+        .container {
+            background-color: white;
+            border-radius: 20px;
+            width: 600px;
+            height: 400px;
+            align-items: center;     /* Centrar todo horizontalmente */
+            display: flex;          /*sumamente necesario para que funcione el align-items*/
+        }
+
+        .left-container{
+        border-radius: 20px;
+        /* Fondo lineal de arriba hacia abajo */
+        background: linear-gradient(
+            to bottom, 
+            hsl(252, 100%, 67%),  /* Light Slate Blue */
+            hsl(241, 81%, 54%)    /* Light Royal Blue */
+        );
+        display: flex;                /* Activar flex */
+        flex-direction: column;       /* Colocar elementos en columna */
+        align-items: center;          /* Centrar horizontalmente */
+        position: relative;
+        overflow: hidden;
+        width: 350px;
+        height: 400px;
+        }
+
+        .left-title{
+            color: hsl(241,100%, 89%);
+            font-family: 'Hanken Grotesk', sans-serif;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        .circle-container{
+            display: flex;
+            align-items: center;
+            border-radius: 50%;
+            justify-content: center;
+            width: 150px;
+            height: 150px;
+            flex-direction: column;   /* Apilar los elementos en columna */
+            background: linear-gradient(
+            to bottom, 
+            hsla(256, 72%, 46%, 1),  /* Light Slate Blue */
+            hsla(241, 72%, 46%, 0)   /* Light Royal Blue */
+        );
+        }
+
+        .title-container{
+            margin-top: 30px;
+            color:  hsl(0, 0%, 100%);
+            font-size:20px;
+            font-family: 'Hanken Grotesk', sans-serif;
+            font-weight: 700;
+            }
+
+
+        .paragraph-container{
+            padding: 20px;
+            text-align: center;
+            max-width: 200px;
+
+            color: hsl(241,100%, 89%);
+        }
+
+
+        .circle-container .score {
+            font-size: 60px;          /* Número más grande */
+            font-weight: bold;
+            font-family: 'Hanken Grotesk', sans-serif;
+            line-height: 1;
+            color:  hsl(0, 0%, 100%);
+        }
+
+.circle-container .total-score {
+    font-size: 14px;          /* Texto más pequeño debajo */
+    margin-top: 4px;
+    color: hsla(241,100%, 89%,0.5);
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: lighter;
+}
+
+
+.right-container{
+        padding: 15px;
+        border-radius: 20px;
+        display: flex;                /* Activar flex */
+        flex-direction: column;       /* Colocar elementos en columna */
+        width: 350px;
+        height: 400px;
+}
+
+.right-title p{
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    text-align: left;
+    color: hsl(224, 30%, 27%);
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 700;
+}
+
+
+.subcategories{
+    padding: 0px 20px;
+    display: flex;               
+    flex-direction: column;       /* Colocar elementos en columna */
+    gap: 16px;                    /* Espacio entre los elementos */
+}
+
+.reaction {
+    display: flex;                   /* Fila principal */
+    align-items: center;             /* Centrar verticalmente ícono y texto */
+    justify-content: space-between;  /* Texto a la izquierda, número a la derecha */
+    background-color: hsla(0, 100%, 67%, 0.1);
+    border-radius: 10px;
+    padding: 10px 15px;
+}
+
+.reaction-left {
+    display: flex;  
+    align-items: center;      /* Alineación vertical */
+    gap: 5px;                 /* Pequeño espacio entre ícono y texto */               
+}
+
+.reaction-text {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color:hsl(0, 100%, 67%);
+}
+
+.subcategories-score {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-size: 14px;
+    color: hsl(224, 30%, 27%);
+}
+
+.reaction-left img {
+    display: block;       /* elimina espacio inline */
+    margin: 0;            /* elimina márgenes del SVG */
+    padding: 0;
+}
+
+
+.memory{
+    display: flex;                   /* Fila principal */
+    align-items: center;             /* Centrar verticalmente ícono y texto */
+    justify-content: space-between;  /* Texto a la izquierda, número a la derecha */
+    background-color: hsla(39, 100%, 56%,0.1);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.memory-left {
+    display: flex;  
+    align-items: center;      /* Alineación vertical */
+    gap: 5px;                 /* Pequeño espacio entre ícono y texto */               
+}
+
+.memory-text {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color:hsl(39, 100%, 56%);
+}
+
+.verbal{
+    display: flex;                   /* Fila principal */
+    align-items: center;             /* Centrar verticalmente ícono y texto */
+    justify-content: space-between;  /* Texto a la izquierda, número a la derecha */
+    background-color: hsla(166, 100%, 37%,0.1);
+    border-radius: 10px;
+    padding: 10px;
+}
+.verbal-left {
+    display: flex;  
+    align-items: center;      /* Alineación vertical */
+    gap: 5px;                 /* Pequeño espacio entre ícono y texto */               
+}
+
+.verbal-text {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color:hsl(166, 100%, 37%);
+}
+
+.visual{
+    display: flex;                   /* Fila principal */
+    align-items: center;             /* Centrar verticalmente ícono y texto */
+    justify-content: space-between;  /* Texto a la izquierda, número a la derecha */
+    background-color: hsla(234, 85%, 45%,0.1);
+    border-radius: 10px;
+    padding: 10px;
+}
+.visual-left {
+    display: flex;  
+    align-items: center;      /* Alineación vertical */
+    gap: 5px;                 /* Pequeño espacio entre ícono y texto */               
+}
+
+.visual-text {
+    font-family: 'Hanken Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color:hsl(234, 85%, 45%);
+}
+
+
+.button-container{
+    display: flex;               
+    flex-direction: column; 
+    padding: 20px;
+}
+
+.btn-continue{
+    border-radius: 30px;
+    background-color: hsl(224, 30%, 27%);
+    border: none !important;
+    color: white;
+    height: 40px;
+
+}
+
+.total{
+    color: hsl(0, 0%, 77%);
+    font-weight: lighter;
+}
+
+
+
+@media (max-width: 768px) {
+
+    /* Asegura que no se vea el body */
+    body {
+        margin: 0;
+        padding: 0;
+        background-color: #fff; /* Mismo color que los contenedores */
+        height: 100vh;
+        overflow: hidden;  /* Oculta cualquier fuga de color */
+        display: flex;
+        justify-content: center;
+        align-items: stretch;
+    }
+
+    /* La caja principal ocupa TODA la pantalla */
+    .container {
+        flex-direction: column;
+        width: 100%;
+        height: 100vh;  /* La clave */
+        border-radius: 0;
+        overflow: hidden; /* Evita fugas por bordes */
+    }
+
+    /* El left ocupa su parte SIN dejar huecos */
+    .left-container {
+        width: 100%;
+        flex: 1; /* Ocupa espacio proporcional */
+        border-radius: 0 0 20px 20px;
+    }
+
+    /* El right ocupa el resto sin dejar fondo */
+    .right-container {
+        width: 100%;
+        flex: 1; /* Ocupa todo lo que falta */
+        background-color: white;
+    }
+}
